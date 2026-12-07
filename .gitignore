@@ -1,0 +1,11 @@
+# Never commit VM images or other huge binaries (GitHub rejects files >100 MB)
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.iso
+*.img
+
+# OS noise
+Thumbs.db
+.DS_Store

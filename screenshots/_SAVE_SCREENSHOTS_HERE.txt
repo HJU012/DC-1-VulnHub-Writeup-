@@ -1,0 +1,18 @@
+Save your screenshots in THIS folder using these exact filenames so they show up in the README:
+
+01-virtualbox-manager.png   -> VirtualBox Manager with the VM list
+02-dc1-network.png          -> DC-1 Settings > Network (NAT Network)
+03-kali-network.png         -> Kali Settings > Network (NAT Network)
+04-dc1-login.png            -> DC-1 boot / login screen
+05-ifconfig.png             -> ifconfig output on Kali
+06-nmap-ping-sweep.png      -> nmap -sn 10.0.2.15/24 result
+07-nmap-full-scan.png       -> nmap -A 10.0.2.3 result
+08-drupal-site.png          -> Drupal site in the browser
+09-msf-search-drupal.png    -> msfconsole "search drupal"
+10-shell-uname.png          -> shell + uname -a
+11-suid-find.png            -> find / -perm -u=s -type f
+12-root-shell.png           -> find . -exec /bin/sh (whoami = root)
+13-final-flag.png           -> cat thefinalflag.txt
+
+PNG or JPG both work, but keep the name the same (just change .png to .jpg if needed
+and update the README links). Delete this .txt file once you've added the screenshots.
